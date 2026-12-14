@@ -1,0 +1,17 @@
+{
+  "editor.quickSuggestionsDelay": 1,
+  "editor.suggest.snippetsPreventQuickSuggestions": true,
+  "terminal.integrated.suggest.quickSuggestions": {
+    "commands": "on",
+    "arguments": "on",
+    "unknown": "on"
+  },
+  "markdown.editor.quickSuggestions": true,
+  "emmet.useInlineCompletions": true,
+  "editor.quickSuggestions": {
+    "on"
+    "other": "offWhenInlineCompletions",
+    "comments": "on",
+    "strings": "on"
+  }
+}
