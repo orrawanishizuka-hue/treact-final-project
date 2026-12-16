@@ -11,5 +11,6 @@
   "workbench.editor.preferHistoryBasedLanguageDetection": true,
   "files.exclude": {
     "**/.git": false
-  }
+  },
+  "python.analysis.useDefaultExcludes": false
 }
