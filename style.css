@@ -5135,13 +5135,7 @@ section {
 @media (max-width: 640px) {
   .container {
     padding: 80px 0;
-    padding-top: 80px;
-    padding-bottom: 80px;
   }
-}
-
-.container {
-  padding: 96px 0;
 }
 
 * {
@@ -5160,7 +5154,7 @@ section {
 #testimonials .row {
   margin-left: auto;
   margin-right: auto;
-  max-width: 1280px;
+  min-width: 1280px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -5180,7 +5174,8 @@ section {
 
 @media (max-width: 768px) {
   .testimonials__img {
-    width: 40%;
+    width: 100%;
+    max-width: 448px;
   }
 }
 
@@ -5190,6 +5185,12 @@ section {
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
   color: #243e63;
+}
+
+@media (max-width: 768px) {
+  .testimonials__desription {
+    padding-left: 0;
+  }
 }
 
 @media (max-width: 768px) {
@@ -5240,9 +5241,9 @@ section {
   line-height: 1.25;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 640px) {
   .section__title {
-    font-size: 36px;
+    font-size: 30px;
   }
 }
 
@@ -5384,6 +5385,7 @@ section {
   font-family: "Inter", sans-serif;
   color: #243e63;
 }
+
 @media (max-width: 640px) {
   .testimonial__bottom {
     flex-direction: column;
@@ -5831,17 +5833,6 @@ section {
   color: #243e63;
 }
 
-.start__button.plan:nth-child(1) {
-  background: #f56565;
-  box-shadow:
-    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
-    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
-    rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
-    rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
-  margin-right: 32px;
-  transition: all 300ms ease;
-}
-
 @media (max-width: 640px) {
   .start__button:nth-child(1) {
     margin-right: 0;
@@ -5903,6 +5894,12 @@ section {
   .start__button {
     padding: 12px 24px;
     font-size: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .btn {
+    line-height: 1.5;
   }
 }
 
