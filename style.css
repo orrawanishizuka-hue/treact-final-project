@@ -874,12 +874,6 @@ header .row {
   margin: 0 auto;
 }
 
-.row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
 * {
   padding: 0;
   box-sizing: border-box;
@@ -1393,7 +1387,7 @@ section {
 
 .row__narrow {
   width: 100%;
-  min-width: 1024px;
+  max-width: 1024px;
   margin: 0 auto;
 }
 
@@ -5803,7 +5797,7 @@ section {
   .start__title {
     text-align: center;
     width: 100%;
-    min-width: 512px;
+    max-width: 512px;
   }
 }
 
@@ -6663,6 +6657,131 @@ a {
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
   color: #243e63;
+}
+
+.footer__row {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__columns {
+  width: 100%;
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer__column {
+  margin-top: 0;
+}
+
+.footer__column--link {
+  color: #f7fafc;
+  font-size: 14px;
+  margin-top: 12px;
+  position: relative;
+  width: fit-content;
+}
+
+.footer__bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__copyright {
+  white-space: nowrap;
+}
+
+.footer__column--link {
+  color: #f7fafc;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.start__container {
+  padding: 96px 0;
+}
+
+.start__button {
+  padding: 20px 40px;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+  .nav__links {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials__img,
+  .testimonials__description {
+    width: 100%;
+    max-width: 448px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__email {
+    height: auto;
+  }
+  .header__email--input {
+    position: static;
+    padding: 16px 0 16px 32px;
+  }
+  .header__email--btn {
+    width: 100%;
+  }
+}
+
+.footer__column--link {
+  color: #f7fafc;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.start__container {
+  padding: 96px 0;
+}
+
+.start__button {
+  padding: 20px 40px;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+  .nav__links {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials__img,
+  .testimonials__description {
+    width: 100%;
+    max-width: 448px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__email {
+    height: auto;
+  }
+  .header__email--input {
+    position: static;
+    padding: 16px 0 16px 32px;
+  }
+  .header__email--btn {
+    width: 100%;
+  }
 }
 
 /* 
