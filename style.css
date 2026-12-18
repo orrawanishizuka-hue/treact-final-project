@@ -6047,6 +6047,7 @@ footer {
 }
 
 .footer__columns {
+  justify-content: space-between;
   margin-top: -48px;
   display: flex;
   flex-wrap: wrap;
@@ -6070,6 +6071,7 @@ footer {
 }
 
 .footer__column {
+  justify-content: space-between;
   margin-top: 48px;
   display: flex;
   flex-direction: column;
@@ -6099,7 +6101,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6111,7 +6113,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6123,7 +6125,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6135,7 +6137,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6183,7 +6185,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6195,7 +6197,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6207,7 +6209,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6219,7 +6221,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6267,7 +6269,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6279,7 +6281,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6291,7 +6293,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6303,7 +6305,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6352,7 +6354,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6364,7 +6366,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6376,7 +6378,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6388,7 +6390,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6448,7 +6450,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6460,7 +6462,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6472,7 +6474,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: relative;
+  position: absolute;
   left: 0;
   bottom: -6px;
   height: 2px;
