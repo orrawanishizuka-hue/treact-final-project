@@ -5943,6 +5943,7 @@ FOOTER ↓
 }
 
 footer {
+  padding: 96px 32px;
   background-color: rgb(100, 21, 255);
   margin-bottom: -32px;
   position: relative;
@@ -6041,7 +6042,7 @@ footer {
 
 @media (max-width: 640px) {
   .footer__columns {
-    justify-content: center;
+    justify-content: space-between;
   }
 }
 
@@ -6098,7 +6099,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6110,7 +6111,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6122,7 +6123,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6134,7 +6135,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6182,19 +6183,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  height: 2px;
-  width: 100%;
-  background: #fff;
-  transition: all 300ms ease;
-  opacity: 0;
-}
-
-.footer__colum--link::after {
-  content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6206,7 +6195,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6218,7 +6207,19 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
+  left: 0;
+  bottom: -6px;
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  transition: all 300ms ease;
+  opacity: 0;
+}
+
+.footer__column--link::after {
+  content: "";
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6266,7 +6267,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6278,7 +6279,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6290,7 +6291,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6302,7 +6303,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6351,7 +6352,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6363,7 +6364,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6375,7 +6376,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6387,7 +6388,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6435,7 +6436,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6447,7 +6448,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6459,7 +6460,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6471,7 +6472,7 @@ footer {
 
 .footer__column--link::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 0;
   bottom: -6px;
   height: 2px;
@@ -6594,6 +6595,7 @@ footer {
 }
 
 .footer__socials {
+  gap: 16px;
   display: flex;
   align-items: center;
 }
