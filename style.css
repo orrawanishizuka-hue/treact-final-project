@@ -5214,11 +5214,13 @@ section {
 .testimonials__description {
   width: 50%;
 }
+
 .testimonials__description {
   display: flex;
   flex-direction: column;
   padding-left: 64px;
 }
+
 * {
   margin: 0;
   padding: 0;
@@ -5305,6 +5307,9 @@ section {
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
   color: #243e63;
+}
+.fa-star {
+  color: rgb(246, 173, 85);
 }
 
 .testimonial__rating {
@@ -5437,8 +5442,9 @@ section {
 
 @media (max-width: 640px) {
   .testimonial__img {
-    height: 64px;
-    width: 64px;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
   }
 }
 
