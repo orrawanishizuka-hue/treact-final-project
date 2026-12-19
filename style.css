@@ -1017,6 +1017,29 @@ header {
     margin-bottom: 80px;
   }
 }
+
+.nav__link[title],
+.menu__link[title] {
+  cursor: default;
+}
+
+.footer__column--text {
+  display: block;
+  width: fit-content;
+  margin-top: 12px;
+  color: #f7fafc;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer__social--link {
+  cursor: default;
+}
+
+.start__button:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
 * {
   margin: 0;
   padding: 0;
