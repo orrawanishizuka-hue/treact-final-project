@@ -12,5 +12,6 @@
   "files.exclude": {
     "**/.git": false
   },
-  "python.analysis.useDefaultExcludes": false
+  "python.analysis.useDefaultExcludes": false,
+  "editor.fontSize": 8
 }
