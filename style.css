@@ -2083,7 +2083,7 @@ img {
 }
 @media (max-width: 768px) {
   .steps__img--wrapper {
-    width: 50%;
+    width: 100%;
     max-width: 448px;
   }
 }
